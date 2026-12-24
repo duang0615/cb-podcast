@@ -1,39 +1,38 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+<channel>
+  <title>可轉債鄧哥</title>
+  <description>每日熱門可轉債分析：量價、溢價率、籌碼與賣回到期，盤後更新。市場分析，非投資建議。
+
+AI Generated</description>
+  <language>zh-tw</language>
+  <itunes:explicit>false</itunes:explicit>
+  <atom:link href="https://muse.ai/podcasts/feed/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4" rel="self" type="application/rss+xml" />
+  <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" />
+  <image>
+    <url>https://muse.ai/podcasts/media/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4/cover.png</url>
     <title>可轉債鄧哥</title>
-    <link>https://duang0615.github.io/cb-podcast/</link>
-    <atom:link href="https://duang0615.github.io/cb-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>每日熱門可轉債分析：挑一檔最熱門的可轉債，講為什麼熱、誰在買誰在賣、溢價背後是主力布局還是散戶追價、風險在哪、明天看什麼。市場討論，非投資建議。</description>
-    <language>zh-tw</language>
-    <itunes:author>麥可鄧（鄧哥）</itunes:author>
-      <itunes:owner>
-        <itunes:name>麥可鄧（鄧哥）</itunes:name>
-      </itunes:owner>
-    <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg"/>
-    <image><url>https://duang0615.github.io/cb-podcast/cover-v2.jpg</url><title>可轉債鄧哥</title><link>https://duang0615.github.io/cb-podcast/</link></image>
-    <itunes:category text="Business"><itunes:category text="Investing"/></itunes:category>
-    <itunes:explicit>false</itunes:explicit>
-    <itunes:type>episodic</itunes:type>
-    <item>
-      <title>每日熱門可轉債分析 2026-12-23 日報示範集：大跌等第二隻腳，燿華三背後那個很有耐心的分點</title>
-      <description>用鄧哥 12/23 日報做示範：大盤跌 1,396 點等第二隻腳，布丁與阿哲深挖燿華三與波段分點回補、雙低可轉債概念，再用同學提問談東洋接近前高與先固定交易模式。市場討論，非投資建議。資料來源均為合法付費資料庫</description>
-      <pubDate>Thu, 24 Dec 2026 15:17:21 +0000</pubDate>
-      <guid isPermaLink="false">a23bc718-d217-4bf9-888d-061656cacbf4</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4/ep-2c82fc6f-f8b2-4c43-8901-23f42e767adc.mp3" length="5368292" type="audio/mpeg"/>
-      <itunes:duration>334</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg"/>
-    </item>
-    <item>
-      <title>每日熱門可轉債分析 2026-12-24：華邦電四溢價三成四，投信點火外資倒貨，誰在接刀</title>
-      <description>布丁與阿哲深挖華邦電四：溢價34.6%背後投信點火、外資倒貨、融資散戶接手，點火的人開始退場。市場分析，非投資建議。資料來源均為合法付費資料庫</description>
-      <pubDate>Thu, 24 Dec 2026 15:14:12 +0000</pubDate>
-      <guid isPermaLink="false">8aa10218-cdbf-4a19-8d65-2ffd230b4a73</guid>
-      <enclosure url="https://muse.ai/podcasts/media/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4/ep-add96da8-2fe0-490c-96ad-c34012d767bd.mp3" length="4729700" type="audio/mpeg"/>
-      <itunes:duration>294</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-      <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg"/>
-    </item>
-  </channel>
+    <link>https://muse.ai/podcasts/feed/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4</link>
+  </image>
+  <item>
+    <title>每日熱門可轉債分析 2026-12-24：華邦電四溢價三成四，投信點火外資倒貨，誰在接刀</title>
+    <description>布丁與阿哲深挖華邦電四：溢價34.6%背後投信點火、外資倒貨、融資散戶接手，點火的人開始退場。市場分析，非投資建議。資料來源均為合法付費資料庫
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4/ep-add96da8-2fe0-490c-96ad-c34012d767bd.mp3" length="4729700" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-add96da8-2fe0-490c-96ad-c34012d767bd</guid>
+    <pubDate>Thu, 24 Dec 2026 15:14:14 +0000</pubDate>
+    <itunes:duration>294</itunes:duration>
+  <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" /><itunes:explicit>false</itunes:explicit></item>
+  <item>
+    <title>每日熱門可轉債分析 2026-12-23 日報示範集：大跌等第二隻腳，燿華三背後那個很有耐心的分點</title>
+    <description>用鄧哥 12/23 日報做示範：大盤跌 1,396 點等第二隻腳，布丁與阿哲深挖燿華三與波段分點回補、雙低可轉債概念，再用同學提問談東洋接近前高與先固定交易模式。市場討論，非投資建議。資料來源均為合法付費資料庫
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4/ep-2c82fc6f-f8b2-4c43-8901-23f42e767adc.mp3" length="5368292" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-2c82fc6f-f8b2-4c43-8901-23f42e767adc</guid>
+    <pubDate>Thu, 24 Dec 2026 15:17:22 +0000</pubDate>
+    <itunes:duration>334</itunes:duration>
+  <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" /><itunes:explicit>false</itunes:explicit></item>
+<link>https://duang0615.github.io/cb-podcast/</link><itunes:author>麥可鄧（鄧哥）</itunes:author><itunes:type>episodic</itunes:type><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:owner><itunes:name>麥可鄧（鄧哥）</itunes:name></itunes:owner></channel>
 </rss>
