@@ -2,17 +2,15 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
 <channel>
   <title>可轉債鄧哥</title>
-  <description>每日熱門可轉債分析：量價、溢價率、籌碼與賣回到期，盤後更新。市場分析，非投資建議。
-
-AI Generated</description>
+  <description>每日熱門可轉債分析：挑一檔最熱門的可轉債，講為什麼熱、誰在買誰在賣、溢價背後是主力布局還是散戶追價、風險在哪、明天看什麼。市場討論，非投資建議。</description>
   <language>zh-tw</language>
   <itunes:explicit>false</itunes:explicit>
-  <atom:link href="https://muse.ai/podcasts/feed/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4" rel="self" type="application/rss+xml" />
+  <atom:link href="https://duang0615.github.io/cb-podcast/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" />
   <image>
-    <url>https://muse.ai/podcasts/media/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4/cover.png</url>
+    <url>https://duang0615.github.io/cb-podcast/cover-v2.jpg</url>
     <title>可轉債鄧哥</title>
-    <link>https://muse.ai/podcasts/feed/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4</link>
+    <link>https://duang0615.github.io/cb-podcast/</link>
   </image>
   <item>
     <title>每日熱門可轉債分析 2026-12-24：華邦電四溢價三成四，投信點火外資倒貨，誰在接刀</title>
