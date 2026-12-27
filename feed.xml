@@ -64,5 +64,13 @@ AI Generated</description>
     <pubDate>Sat, 26 Dec 2026 13:56:16 +0000</pubDate>
     <itunes:duration>424</itunes:duration>
   <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" /><itunes:explicit>false</itunes:explicit></item>
+  <item>
+    <title>教學集 第4集：可轉債怎麼挑？</title>
+    <description>布丁主持提問、鄧哥親自回答：可轉債一百多檔怎麼挑，先看價格與溢價，再看籌碼。本節目為市場討論分享，不構成投資建議。</description>
+    <enclosure url="https://duang0615.github.io/cb-podcast/episodes/ep04-ke-zhuan-zhai-zen-me-tiao.mp3" length="2250477" type="audio/mpeg" />
+    <guid isPermaLink="false">ep04-ke-zhuan-zhai-zen-me-tiao-20261227</guid>
+    <pubDate>Sun, 27 Dec 2026 09:12:12 +0000</pubDate>
+    <itunes:duration>94</itunes:duration>
+  <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" /><itunes:explicit>false</itunes:explicit></item>
 <link>https://duang0615.github.io/cb-podcast/</link><itunes:author>麥可鄧（鄧哥）</itunes:author><itunes:type>episodic</itunes:type><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:owner><itunes:name>麥可鄧（鄧哥）</itunes:name></itunes:owner></channel>
 </rss>
