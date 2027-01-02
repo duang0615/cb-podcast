@@ -7,12 +7,12 @@
 AI Generated</description>
   <language>zh-tw</language>
   <itunes:explicit>false</itunes:explicit>
-  <atom:link href="https://muse.ai/podcasts/feed/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4" rel="self" type="application/rss+xml" />
+  <atom:link href="https://duang0615.github.io/cb-podcast/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" />
   <image>
-    <url>https://muse.ai/podcasts/media/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4/cover.png</url>
+    <url>https://duang0615.github.io/cb-podcast/cover-v2.jpg</url>
     <title>可轉債鄧哥</title>
-    <link>https://muse.ai/podcasts/feed/1299255309944093/97081b94-89e5-4eb6-acf4-dd9e057adfd4</link>
+    <link>https://duang0615.github.io/cb-podcast/</link>
   </image>
   <item>
     <title>每日熱門可轉債分析 2026-12-24：華邦電四溢價三成四，投信點火外資倒貨，誰在接刀</title>
@@ -104,5 +104,7 @@ AI Generated</description>
     <pubDate>Mon, 28 Dec 2026 14:00:22 +0000</pubDate>
     <itunes:duration>381</itunes:duration>
   <itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" /><itunes:explicit>false</itunes:explicit></item>
+<item><title>大跌 1,396 點那天，跌停的高力要看什麼？｜可轉債鄧哥</title><description>本節目使用 AI 聲音。12/23 大盤大跌那天，日報聊到跌停的高力，以及外資投信同買的盟立。到 12/29 收盤，高力從 1,135 到 1,245 元，中間 12/28 一度跌回 1,135 元；盟立從 176 到 201 元。本節目內容為教學分享與市場資料整理，不構成任何投資建議。節目中提到的個股、可轉債和 ETF，都只是說明觀念的案例，不是推薦買賣。過去的表現不代表未來的結果，投資有風險，請自行判斷。</description><enclosure url="https://duang0615.github.io/cb-podcast/episodes/ep-87d2a0d6-405c-4960-b083-e1725b2ac15c.mp3" length="4335952" type="audio/mpeg" /><guid isPermaLink="false">ep-87d2a0d6-405c-4960-b083-e1725b2ac15c</guid><pubDate>Tue, 29 Dec 2026 22:00:00 +0800</pubDate><itunes:duration>271</itunes:duration><itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" /><itunes:explicit>false</itunes:explicit></item>
+<item><title>外資賣超 215 億、期貨空單卻減少，營收增 46% 的波若威怎麼了？｜可轉債鄧哥</title><description>本節目使用 AI 聲音。12/31 是 2026 年最後一個交易日，加權跌 0.62%、櫃買漲 0.75%，外資現貨賣超 214.7 億元，台指期淨空單減少 1,642 口。回頭看 12/29 日報聊到的光通股：波若威 11 月營收年增 45.83%，收盤從 355 到 404.5 元，12/31 盤中一度到 424 元；同時聊到的光聖，收盤從 995 到 988 元。本節目內容為教學分享與市場資料整理，不構成任何投資建議。節目中提到的個股、可轉債和 ETF，都只是說明觀念的案例，不是推薦買賣。過去的表現不代表未來的結果，投資有風險，請自行判斷。</description><enclosure url="https://duang0615.github.io/cb-podcast/episodes/ep-9fd8a894-4417-47fe-9b57-c4118708ddc9.mp3" length="4579204" type="audio/mpeg" /><guid isPermaLink="false">ep-9fd8a894-4417-47fe-9b57-c4118708ddc9</guid><pubDate>Fri, 01 Jan 2027 22:00:00 +0800</pubDate><itunes:duration>286</itunes:duration><itunes:image href="https://duang0615.github.io/cb-podcast/cover-v2.jpg" /><itunes:explicit>false</itunes:explicit></item>
 <link>https://duang0615.github.io/cb-podcast/</link><itunes:author>麥可鄧（鄧哥）</itunes:author><itunes:type>episodic</itunes:type><itunes:category text="Business"><itunes:category text="Investing" /></itunes:category><itunes:owner><itunes:name>麥可鄧（鄧哥）</itunes:name></itunes:owner></channel>
 </rss>
